@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Washington, D.C. Attractions Map</title>
+
+  
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+ 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+
+  <style>
+    html, body, #map {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    
+    .map-title {
+      position: fixed;
+      top: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1001;
+      background: #1e293b;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    .map-title h1 {
+      margin: 0;
+      font-size: 18px;
+    }
+
+    .map-title p {
+      margin: 4px 0 0;
+      font-size: 13px;
+    }
+
+    .map-title a {
+      color: #7dd3fc;
+      text-decoration: underline;
+    }
+
+   
+    .icon-pin {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #ffffff;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+      font-size: 13px;
+    }
+
+    
+    .legend {
+      background: #1e293b;
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 8px;
+      line-height: 1.8;
+      font-size: 13px;
+    }
+
+    .legend i {
+      width: 18px;
+      text-align: center;
+      margin-right: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="map-title">
+    <h1>First-Timer Attractions in Washington, D.C.</h1>
+    <p>
+      Data from
+      <a href="https://www.bloggeratlarge.com/fun-things-to-do-in-washington-dc-for-first-timers/" target="_blank" rel="noopener noreferrer">Blogger at Large</a>
+    </p>
+  </div>
+
+  <div id="map"></div>
+
+  
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <script>
+
+    var map = L.map("map").setView([38.895, -77.038], 13);
+
+    
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+      attribution: "Tiles &copy; Esri",
+      maxZoom: 16
+    }).addTo(map);
+
+    
+    function createMarker(feature, latlng) {
+      var type = feature.properties["Attraction Type"];
+      var iconClass = "fa-solid fa-location-dot";
+      var color = "#64748b";
+
+      if (type === "Memorial") {
+        iconClass = "fa-solid fa-monument";
+        color = "#e11d48";
+      } else if (type === "Monument") {
+        iconClass = "fa-solid fa-landmark-dome";
+        color = "#ea580c";
+      } else if (type === "Museum") {
+        iconClass = "fa-solid fa-building-columns";
+        color = "#7c3aed";
+      } else if (type === "Governmental Building") {
+        iconClass = "fa-solid fa-landmark";
+        color = "#2563eb";
+      } else if (type === "Landmark") {
+        iconClass = "fa-solid fa-cross";
+        color = "#ca8a04";
+      } else if (type === "Zoo") {
+        iconClass = "fa-solid fa-paw";
+        color = "#16a34a";
+      } else if (type === "Theatre") {
+        iconClass = "fa-solid fa-masks-theater";
+        color = "#db2777";
+      } else if (type === "Metro Station") {
+        iconClass = "fa-solid fa-train-subway";
+        color = "#0f172a";
+      }
+
+      var customIcon = L.divIcon({
+        className: "",
+        html: '<div class="icon-pin" style="background:' + color + ';"><i class="' + iconClass + '"></i></div>',
+        iconSize: [28, 28],
+        iconAnchor: [14, 14]
+      });
+
+      return L.marker(latlng, { icon: customIcon });
+    }
+
+    
+    function addPopup(feature, layer) {
+      var p = feature.properties;
+      var popupText = "<h3>" + p["Name"] + "</h3>";
+
+      if (p["Attraction Type"]) popupText += "<b>Type:</b> " + p["Attraction Type"] + "<br>";
+      if (p["Metro Lines"]) popupText += "<b>Metro Lines:</b> " + p["Metro Lines"] + "<br>";
+      if (p["Google Star Rating"]) popupText += "<b>Rating:</b> " + p["Google Star Rating"] + " ★<br>";
+      if (p["Price"]) popupText += "<b>Price:</b> " + p["Price"] + "<br>";
+      if (p["Operating Hours"]) popupText += "<b>Hours:</b> " + p["Operating Hours"] + "<br>";
+      if (p["How Long People Usually Spend Here"]) popupText += "<b>Visit Time:</b> " + p["How Long People Usually Spend Here"] + "<br>";
+      if (p["When it Opened"]) popupText += "<b>Opened:</b> " + p["When it Opened"] + "<br>";
+      if (p["Address"]) popupText += "<b>Address:</b> " + p["Address"] + "<br>";
+      if (p["Additional Info"]) popupText += "<p>" + p["Additional Info"] + "</p>";
+      if (p["Website"]) popupText += '<a href="' + p["Website"] + '" target="_blank" rel="noopener noreferrer">Official Website</a>';
+
+      layer.bindPopup(popupText);
+    }
+
+   
+    fetch("dcupdate2.geojson")
+      .then(function (response) {
+        return response.json();
+      })
+      .then(function (data) {
+        L.geoJSON(data, {
+          style: function () {
+            return {
+              color: "#0284c7",
+              weight: 2,
+              fillOpacity: 0.2
+            };
+          },
+          pointToLayer: createMarker,
+          onEachFeature: addPopup
+        }).addTo(map);
+      });
+
+    
+    fetch("dcmetro.geojson")
+      .then(function (response) {
+        return response.json();
+      })
+      .then(function (data) {
+        L.geoJSON(data, {
+          pointToLayer: createMarker,
+          onEachFeature: addPopup
+        }).addTo(map);
+      });
+
+   
+    var legend = L.control({ position: "bottomright" });
+    legend.onAdd = function () {
+      var div = L.DomUtil.create("div", "legend");
+      div.innerHTML =
+        "<b>Map Legend</b><br>" +
+        '<i class="fa-solid fa-monument" style="color:#e11d48;"></i> Memorial<br>' +
+        '<i class="fa-solid fa-landmark-dome" style="color:#ea580c;"></i> Monument<br>' +
+        '<i class="fa-solid fa-building-columns" style="color:#7c3aed;"></i> Museum<br>' +
+        '<i class="fa-solid fa-landmark" style="color:#2563eb;"></i> Gov. Building<br>' +
+        '<i class="fa-solid fa-cross" style="color:#ca8a04;"></i> Landmark<br>' +
+        '<i class="fa-solid fa-paw" style="color:#16a34a;"></i> Zoo<br>' +
+        '<i class="fa-solid fa-masks-theater" style="color:#db2777;"></i> Theatre<br>' +
+        '<i class="fa-solid fa-train-subway" style="color:#94a3b8;"></i> Metro Station';
+      return div;
+    };
+    legend.addTo(map);
+
+
+    L.control.scale().addTo(map);
+  </script>
+
+</body>
+</html>

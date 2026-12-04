@@ -1,0 +1,481 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "National Mall",
+        "Address": "Larger than a single address",
+        "How Long People Usually Spend Here": "4 Hours",
+        "Attraction Type": "Memorial",
+        "Google Star Rating": 4.8,
+        "Operating Hours": "24/7",
+        "Website": "https://www.nps.gov/nama/index.htm",
+        "Additional Info": "Reports say there are food trucks to be found here",
+        "Price": "Free (theoretically)",
+        "When it Opened": "1791 (Though much of it came later)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.036114, 38.887623]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Washington Monument",
+        "Address": "2 15th St NW, Washington, DC 20024",
+        "When it Opened": "October 9, 1888",
+        "Attraction Type": "Monument",
+        "Google Star Rating": 4.7,
+        "Operating Hours": "9:00 AM – 5:00 PM",
+        "Website": "https://www.nps.gov/wamo/index.htm",
+        "Price": "$1",
+        "Additional Info": "The $1 fee is for a timed ticket to go to the top of the tower; kids 2 and under are free",
+        "How Long People Usually Spend Here": "45-60 minutes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.035286, 38.889498]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Lincoln Memorial",
+        "Address": "2 Lincoln Memorial Cir NW, Washington, DC 20002",
+        "Google Star Rating": 4.8,
+        "Operating Hours": "24/7",
+        "Website": "https://www.nps.gov/linc/index.htm",
+        "Additional Info": "Looks wonderful lit up at night",
+        "Price": "Free",
+        "When it Opened": "May 30, 1922",
+        "How Long People Usually Spend Here": "15 minutes, or 45 minutes with the exhibit underneath"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.050208, 38.889277]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "World War II Memorial",
+        "Address": "1750 Independence Ave SW, Washington, DC 20024",
+        "Website": "https://www.nps.gov/wwii/index.htm",
+        "Additional Info": "Honors the 16 million Americans who served in the armed forces during WWII",
+        "Price": "Free",
+        "Operating Hours": "24/7",
+        "When it Opened": "April 29, 2004",
+        "Attraction Type": "Memorial",
+        "Google Star Rating": 4.9,
+        "How Long People Usually Spend Here": "15-30 minutes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.040505, 38.889239]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Vietnam Veterans Memorial",
+        "Price": "Free",
+        "Google Star Rating": 4.9,
+        "Attraction Type": "Memorial",
+        "When it Opened": "November 13, 1982",
+        "Operating Hours": "24/7",
+        "How Long People Usually Spend Here": "20-30 minutes",
+        "Website": "https://www.nps.gov/vive/index.htm",
+        "Address": "5 Henry Bacon Dr NW, Washington, DC 20002",
+        "Additional Info": "Honors over 58,318 U.S. service members who died or went missing in the Vietnam War"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.047711, 38.89122]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Korean War Veterans Memorial",
+        "Attraction Type": "Memorial",
+        "Google Star Rating": 4.8,
+        "Operating Hours": "24/7",
+        "How Long People Usually Spend Here": "15-20 minutes",
+        "Website": "https://www.nps.gov/kowa/index.htm",
+        "Price": "Free",
+        "When it Opened": "July 27, 1995",
+        "Additional Info": "Features 19 stainless steel statues representing the 5.8 million Americans who served during the war",
+        "Address": "10 Daniel French Dr SW, Washington, DC 20002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.047279, 38.887725]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Martin Luther King Jr. Memorial",
+        "How Long People Usually Spend Here": "10-15 minutes",
+        "Address": "1964 Independence Ave SW, Washington, DC 20004",
+        "Attraction Type": "Memorial",
+        "Google Star Rating": 4.9,
+        "Website": "https://www.nps.gov/mlkm/index.htm",
+        "Operating Hours": "24/7",
+        "When it Opened": "August 22, 2011",
+        "Price": "Free",
+        "Additional Info": "Its dedication ceremony was originally set for August 28, 2011, but was pushed back due to Hurricane Irene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.044236, 38.88623]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Franklin Delano Roosevelt Memorial",
+        "Address": "400 West Basin Dr SW, Washington, DC 20002",
+        "How Long People Usually Spend Here": "15-20 minutes",
+        "Attraction Type": "Memorial",
+        "Google Star Rating": 4.9,
+        "Operating Hours": "24/7",
+        "Website": "https://www.nps.gov/frde/index.htm",
+        "Additional Info": "Spans 7.5 acres along the Tidal Basin across four outdoor rooms representing FDR's four terms",
+        "Price": "Free",
+        "When it Opened": "May 2, 1997"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.043868, 38.883625]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The White House",
+        "Address": "1600 Pennsylvania Avenue NW, Washington, DC 20500",
+        "How Long People Usually Spend Here": "5 minutes from outside, longer if you get a tour",
+        "Attraction Type": "Governmental Building",
+        "Google Star Rating": null,
+        "Operating Hours": "24/7 (exterior)",
+        "Website": "https://www.whitehouse.gov",
+        "Additional Info": "Tours are free but must be requested through your Member of Congress in advance; available 7:30 AM – 11:30 AM Tue–Thu and 7:30 AM – 1:30 PM Fri–Sat",
+        "Price": "Free",
+        "When it Opened": "November 1, 1800"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.036555, 38.897642]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The People's House",
+        "Address": "1700 Pennsylvania Ave NW, Washington, DC 20006",
+        "How Long People Usually Spend Here": "60-90 minutes",
+        "Attraction Type": "Museum",
+        "Google Star Rating": 4.7,
+        "Operating Hours": "9:00 AM – 5:00 PM",
+        "Website": "https://thepeopleshouse.org",
+        "Additional Info": "Interactive White House experience with a full-scale Oval Office replica and a well-reviewed gift shop",
+        "Price": "Free (donations encouraged when reserving a timed pass)",
+        "When it Opened": "September 23, 2024"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.03969, 38.89861]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "United States Capitol",
+        "Address": "First St SE, Washington, DC 20004",
+        "How Long People Usually Spend Here": "1.5 to 2 hours",
+        "Attraction Type": "Governmental Building",
+        "Google Star Rating": 4.7,
+        "Operating Hours": "8:30 AM – 4:30 PM (closed Sundays)",
+        "Website": "https://www.visitthecapitol.gov",
+        "When it Opened": "November 17, 1800",
+        "Price": "Free",
+        "Additional Info": "Seat of the U.S. Congress—where federal laws are made"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.008998, 38.889812]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Ford's Theatre",
+        "Google Star Rating": 4.7,
+        "Attraction Type": "Museum",
+        "Website": "https://fords.org",
+        "Operating Hours": "8:30 AM – 5:00 PM",
+        "Price": "$5",
+        "Additional Info": "Hosts live performances and preserves the Presidential Box where Abraham Lincoln was shot",
+        "When it Opened": "August 1863",
+        "Address": "511 10th St NW, Washington, DC 20004",
+        "How Long People Usually Spend Here": "1.5 to 2 hours"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.025653, 38.896646]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Washington National Cathedral",
+        "Address": "3101 Wisconsin Ave NW, Washington, DC 20016",
+        "Website": "https://cathedral.org/",
+        "Attraction Type": "Landmark",
+        "Price": "$15–$20",
+        "Operating Hours": "10:00 AM – 5:00 PM",
+        "Google Star Rating": 4.8,
+        "How Long People Usually Spend Here": "1-2 hours",
+        "When it Opened": "September 29, 1990",
+        "Additional Info": "Includes a lower chapel that stayed open for worship during the 83 years the main cathedral was under construction"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.070871, 38.930517]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Smithsonian National Zoological Park",
+        "Address": "3001 Connecticut Ave NW, Washington, DC 20008",
+        "How Long People Usually Spend Here": "2-4 hours",
+        "Attraction Type": "Zoo",
+        "Google Star Rating": 4.6,
+        "Operating Hours": "8:00 AM – 4:00 PM (8:00 AM – 6:00 PM in summer)",
+        "Website": "https://nationalzoo.si.edu",
+        "Price": "Free",
+        "Additional Info": "One of the few zoos in the U.S. with giant pandas—and the only one with free admission",
+        "When it Opened": "1889"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.049163, 38.929304]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "National Museum of Natural History",
+        "Google Star Rating": 4.8,
+        "Attraction Type": "Museum",
+        "Operating Hours": "10:00 AM – 5:30 PM",
+        "Website": "https://naturalhistory.si.edu",
+        "Address": "10th St & Constitution Ave NW, Washington, DC 20560",
+        "How Long People Usually Spend Here": "2-4 hours",
+        "Price": "Free",
+        "When it Opened": "March 17, 1910",
+        "Additional Info": "Home to the Hope Diamond and dinosaur halls; deep visits can easily take longer than 4 hours, with cafes and gift shops on-site"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.026009, 38.891265]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "National Museum of African American History and Culture",
+        "Attraction Type": "Museum",
+        "Google Star Rating": 4.8,
+        "Website": "https://nmaahc.si.edu",
+        "Operating Hours": "10:00 AM – 5:30 PM (12:00 PM – 5:30 PM on Mondays)",
+        "Price": "Free",
+        "When it Opened": "September 24, 2016",
+        "Address": "1400 Constitution Ave NW, Washington, DC 20560",
+        "How Long People Usually Spend Here": "3-6 hours",
+        "Additional Info": "The building's three-tiered bronze-colored corona is inspired by traditional Yoruban art from West Africa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.03271, 38.891059]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "National Gallery of Art",
+        "Address": "6th St and Constitution Ave NW, Washington, DC 20565",
+        "How Long People Usually Spend Here": "2-4 hours",
+        "Attraction Type": "Museum",
+        "Google Star Rating": 4.8,
+        "Operating Hours": "10:00 AM – 5:00 PM",
+        "Website": "https://www.nga.gov",
+        "Additional Info": "Split into three areas: the neoclassical West Building, the modern East Building, and an outdoor Sculpture Garden",
+        "Price": "Free",
+        "When it Opened": "March 17, 1941"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.019878, 38.891273]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "National Air and Space Museum",
+        "Attraction Type": "Museum",
+        "Operating Hours": "10:00 AM – 5:30 PM",
+        "Price": "Free",
+        "Website": "https://airandspace.si.edu",
+        "Google Star Rating": 4.6,
+        "Address": "650 Jefferson Dr SW, Washington, DC 20560",
+        "How Long People Usually Spend Here": "2-3 hours",
+        "When it Opened": "July 1, 1976",
+        "Additional Info": "Displays a touchable moon rock alongside the original 1903 Wright Flyer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.019847, 38.888105]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "National Portrait Gallery",
+        "Attraction Type": "Museum",
+        "Operating Hours": "11:30 AM – 7:00 PM",
+        "Address": "8th St NW & G St NW, Washington, DC 20001",
+        "How Long People Usually Spend Here": "2-3 hours",
+        "Google Star Rating": 4.8,
+        "Website": "https://npg.si.edu/home/national-portrait-gallery",
+        "Price": "Free",
+        "When it Opened": "October 7, 1968",
+        "Additional Info": "Located inside the historic Old Patent Office Building"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.022413, 38.897862]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "International Spy Museum",
+        "Address": "700 L'Enfant Plaza SW, Washington, DC 20024",
+        "Attraction Type": "Museum",
+        "Website": "https://www.spymuseum.org/",
+        "Google Star Rating": 4.4,
+        "Operating Hours": "10:00 AM – 6:00 PM (9:00 AM – 7:00 PM Sat, 9:00 AM – 6:00 PM Sun)",
+        "Price": "$24.95 to $39.95",
+        "When it Opened": "May 12, 2019",
+        "Additional Info": "Originally opened in Penn Quarter on July 19, 2002, before moving to its purpose-built L'Enfant Plaza building in 2019",
+        "How Long People Usually Spend Here": "2-3 hours"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.0256, 38.883938]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "John F. Kennedy Center for the Performing Arts",
+        "Address": "2700 F St NW, Washington, DC 20566",
+        "Attraction Type": "Theatre",
+        "When it Opened": "September 8, 1971",
+        "Website": "https://www.kennedy-center.org",
+        "Additional Info": "Major performing arts complex hosting concerts, theater, and free daily guided tours",
+        "Price": "Free Guided Tours",
+        "Operating Hours": "11:00 AM – 2:30 PM (tours; 10:00 AM – 12:30 PM Sat–Sun)",
+        "Google Star Rating": 4.8,
+        "How Long People Usually Spend Here": "1-2 hours"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-77.05571, 38.89586]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Georgetown",
+        "Address": null,
+        "How Long People Usually Spend Here": null,
+        "Attraction Type": "Neighborhood",
+        "Google Star Rating": null,
+        "Operating Hours": "24/7",
+        "Additional Info": "Historic waterfront neighborhood founded in 1751, known for cobblestone streets, Federal-era architecture, and shopping",
+        "When it Opened": "Founded in 1751",
+        "Price": null,
+        "Website": null
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-77.057582, 38.899876],
+            [-77.056039, 38.913664],
+            [-77.058803, 38.915377],
+            [-77.059631, 38.912584],
+            [-77.063734, 38.914101],
+            [-77.063063, 38.9173],
+            [-77.065308, 38.9173],
+            [-77.06691, 38.918019],
+            [-77.06898, 38.919033],
+            [-77.069424, 38.916532],
+            [-77.072914, 38.916489],
+            [-77.073101, 38.912611],
+            [-77.076696, 38.912664],
+            [-77.080131, 38.91269],
+            [-77.079764, 38.909748],
+            [-77.079266, 38.905188],
+            [-77.077815, 38.905067],
+            [-77.074975, 38.904752],
+            [-77.070071, 38.904159],
+            [-77.067476, 38.903384],
+            [-77.065562, 38.902763],
+            [-77.063726, 38.902282],
+            [-77.061373, 38.901646],
+            [-77.060355, 38.901133],
+            [-77.058939, 38.900699],
+            [-77.058021, 38.899907],
+            [-77.057582, 38.899876]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The Wharf",
+        "Address": null,
+        "How Long People Usually Spend Here": null,
+        "Attraction Type": "Neighborhood",
+        "Google Star Rating": null,
+        "Operating Hours": null,
+        "Website": "https://www.wharfdc.com",
+        "Additional Info": "Redeveloped waterfront district along the Washington Channel packed with restaurants, bars, music venues, and piers",
+        "Price": "Varies",
+        "When it Opened": "October 2017 (Phase 2 completed October 2022)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-77.027006, 38.87878],
+            [-77.025362, 38.877554],
+            [-77.024538, 38.876922],
+            [-77.022575, 38.878346],
+            [-77.023297, 38.879043],
+            [-77.02501, 38.880447],
+            [-77.027006, 38.87878]
+          ]
+        ]
+      }
+    }
+  ]
+}
